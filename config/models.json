@@ -1,0 +1,29 @@
+{
+  "providers": {
+    "inkling-local": {
+      "baseUrl": "http://127.0.0.1:18128/v1",
+      "api": "openai-completions",
+      "apiKey": "$INKLING_GATEWAY_API_KEY",
+      "compat": {
+        "supportsStore": false,
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": true,
+        "supportsUsageInStreaming": true,
+        "supportsStrictMode": false,
+        "supportsLongCacheRetention": false,
+        "maxTokensField": "max_tokens"
+      },
+      "models": [
+        {
+          "id": "inkling-2-mini",
+          "name": "Inkling-2-Mini (GB10 gateway)",
+          "input": ["text"],
+          "reasoning": true,
+          "contextWindow": 131072,
+          "maxTokens": 4096,
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+.env
+.env.*
+*.clixml
+*.log
+auth.json
+models-store.json
+node_modules/
+.bb/
+.pi/
+local-logs/
